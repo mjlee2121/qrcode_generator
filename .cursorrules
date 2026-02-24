@@ -1,0 +1,9 @@
+# Project: QR Generator App
+# Tech Stack: Next.js (App Router), Tailwind CSS, Python (FastAPI)
+
+- Use Next.js for the UI and Python for the QR generation logic/API.
+- Keep the Frontend (/frontend) and Backend (/backend) in separate directories.
+- When working on UI, ONLY reference @frontend files.
+- When working on API, ONLY reference @backend files.
+- Favor 'shadcn/ui' components for the frontend to reduce custom CSS tokens.
+- Output only the specific function or block being changed.
